@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Queens</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ffe6f0; /* cold pink background */
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #ff66b2, #cc0066); /* dark pink gradient */
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2.5em; }
+    header p { font-size: 1.2em; margin-top: 10px; }
+
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    h2 { text-align: center; color: #cc0066; margin-bottom: 30px; }
+
+    .ideas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .idea {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      width: 220px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .idea img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+    .idea h3 { margin: 15px 0 10px 0; color: #ff66b2; }
+    .idea p { padding: 0 10px 15px 10px; font-size: 0.95em; }
+
+    .idea button {
+      margin-bottom: 15px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      color: white;
+    }
+    .idea button:nth-child(3) { background-color: #cc0066; }
+    .idea button:nth-child(4) { background-color: #ff66b2; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #cc0066;
+      color: white;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      .ideas { flex-direction: column; align-items: center; }
+      .idea { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>For Queens</h1>
+  <p>Every queen will be here</p>
+</header>
+
+<section>
+  <h2>Our Ideas</h2>
+  <div class="ideas">
+    <div class="idea">
+      <img src="https://via.placeholder.com/220x150.png?text=Idea+1" alt="Idea 1">
+      <h3>Idea One</h3>
+      <p>This is the first amazing idea for all queens.</p>
+      <button>Learn More</button>
+    </div>
+    <div class="idea">
+      <img src="https://via.placeholder.com/220x150.png?text=Idea+2" alt="Idea 2">
+      <h3>Idea Two</h3>
+      <p>The second idea brings more power and elegance.</p>
+      <button style="background-color:#ff66b2;">Learn More</button>
+    </div>
+    <div class="idea">
+      <img src="https://via.placeholder.com/220x150.png?text=Idea+3" alt="Idea 3">
+      <h3>Idea Three</h3>
+      <p>Third idea to inspire every queen daily.</p>
+      <button style="background-color:#cc0066;">Learn More</button>
+    </div>
+    <div class="idea">
+      <img src="https://via.placeholder.com/220x150.png?text=Idea+4" alt="Idea 4">
+      <h3>Idea Four</h3>
+      <p>Fourth idea for empowerment and creativity.</p>
+      <button style="background-color:#ff66b2;">Learn More</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 For Queens
+</footer>
+
+</body>
+</html>
